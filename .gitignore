@@ -1,0 +1,8 @@
+.env
+*.zip
+.DS_Store
+Thumbs.db
+# gambar yang diunggah admin tidak ikut ke Git (bawaan: sample-*.svg tetap ikut)
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep

@@ -1,0 +1,6 @@
+# Uploaded files are images only: never execute scripts from this folder.
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(php[0-9]?|phtml|phar|pl|py|cgi|sh)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
